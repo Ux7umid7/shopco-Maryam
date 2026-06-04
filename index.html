@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop co</title>
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/index.css" />
+
+    <!-- (fontawesome link) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- (end fontawesome link) -->
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <h1 class="header-logo">SHOP.CO</h1>
+        </div>
+
+        <div class="options">
+          <select class="header-option" name="" id="">
+            <option value="">Shop</option>
+            <option value="">b</option>
+            <option value="">c</option>
+          </select>
+
+          <a class="header-link" href="">On sale</a>
+          <a class="header-link" href="">New Arrivals</a>
+          <a class="header-link" href="">Brands</a>
+        </div>
+
+        <div class="search">
+          <input type="text" placeholder="Search for products..." />
+        </div>
+
+        <div class="accaunt">
+          <a href="/pages/cart.html">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count">0</span>
+          </a>
+
+          <i class="fa-regular fa-circle-user"></i>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="hero">
+        <div class="container">
+          <div class="hero-top">
+            <div class="hero-left">
+              <p class="hero-title">
+                FIND CLOTHES <br />THAT MATCHES <br />
+                YOUR STYLE
+              </p>
+              <p class="hero-info">
+                Browse through our diverse range of meticulously crafted
+                garments, designed
+                <br />
+                to bring out your individuality and cater to your sense of
+                style.
+              </p>
+              <button class="hero-btn">Shop Now</button>
+
+              <div class="hero-stats">
+                <div class="hero-stats_1">
+                  <p class="hero-stats_num">200+</p>
+                  <p class="hero-stats-inf">International Brands</p>
+                </div>
+                <div class="hero-stats_2">
+                  <p class="hero-stats_num">2,000+</p>
+                  <p class="hero-stats-inf">High-Quality Products</p>
+                </div>
+                <div class="hero-stats_3">
+                  <p class="hero-stats_num">30,000+</p>
+                  <p class="hero-stats-inf">Happy Customers</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-right">
+              <img src="assets/hero-img.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="container">
+            <img src="assets/versace.png" alt="" />
+            <img src="assets/zara.png" alt="" />
+            <img src="assets/gucci.png" alt="" />
+            <img src="assets/prada.png" alt="" />
+            <img src="assets/calvin.png" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <section class="products new-arriwals">
+        <div class="container">
+          <h2 class="pr-title">NEW ARRIVALS</h2>
+
+          <div class="grid new-cards">
+            <div class="pr-card">
+              <div class="pr-card-img">
+                <img
+                  src="assets/e01f5d3cd9029bd465a4c7158689ab1619693014.png"
+                  alt=""
+                />
+              </div>
+              <h4>Sleeve Striped T-shirt</h4>
+              <div class="card-info">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half"></i>
+                </div>
+
+                <div class="card-rate"><span class="rate"> 4.5/</span>5</div>
+              </div>
+
+              <div class="card-numbers">
+                $130 <span class="old">$160</span>
+                <span class="card-sale">-20%</span>
+              </div>
+            </div>
+
+            <div class="pr-card">
+              <div class="pr-card-img">
+                <img
+                  src="assets/e01f5d3cd9029bd465a4c7158689ab1619693014.png"
+                  alt=""
+                />
+              </div>
+              <h4>Sleeve Striped T-shirt</h4>
+              <div class="card-info">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half"></i>
+                </div>
+                <div class="card-rate"><span class="rate"> 4.5/</span>5</div>
+              </div>
+
+              <b>
+                <div class="card-numbers">
+                  $130 <span class="old">$160</span>
+                  <span class="card-sale">-20%</span>
+                </div>
+              </b>
+            </div>
+
+            <div class="pr-card">
+              <div class="pr-card-img">
+                <img
+                  src="assets/e01f5d3cd9029bd465a4c7158689ab1619693014.png"
+                  alt=""
+                />
+              </div>
+              <h4>Sleeve Striped T-shirt</h4>
+              <div class="card-info">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half"></i>
+                </div>
+                <div class="card-rate"><span class="rate"> 4.5/</span>5</div>
+              </div>
+
+              <b>
+                <div class="card-numbers">
+                  $130 <span class="old">$160</span>
+                  <span class="card-sale">-20%</span>
+                </div>
+              </b>
+            </div>
+
+            <div class="pr-card">
+              <div class="pr-card-img">
+                <img
+                  src="assets/e01f5d3cd9029bd465a4c7158689ab1619693014.png"
+                  alt=""
+                />
+              </div>
+              <h4>Sleeve Striped T-shirt</h4>
+              <div class="card-info">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star-half"></i>
+                </div>
+                <div class="card-rate"><span class="rate"> 4.5/</span>5</div>
+              </div>
+
+              <b>
+                <div class="card-numbers">
+                  $130 <span class="old">$160</span>
+                  <span class="card-sale">-20%</span>
+                </div>
+              </b>
+            </div>
+          </div>
+
+          <button class="pr-btn">View All</button>
+        </div>
+      </section>
+
+      <section class="products top-selling">
+        <div class="container">
+          <h2 class="pr-title">TOP SELLING</h2>
+
+          <div class="grid top-cards">
+            <!-- 
+                    <div class="pr-card">
+                        <div class="pr-card-img">
+                            <img src="assets/e01f5d3cd9029bd465a4c7158689ab1619693014.png" alt="">
+                        </div>
+                        <h4>Sleeve Striped T-shirt</h4>
+                        <div class="card-info">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half"></i>
+                            </div>
+                            <div class="card-rate"><span class="rate"> 4.5/</span>5</div>
+                        </div>
+
+                        <b>
+                            <div class="card-numbers">$130 <span class="old">$160</span> <span
+                                    class="card-sale">-20%</span> </div>
+                        </b>
+
+                    </div>
+
+                    <div class="pr-card">
+                        <div class="pr-card-img">
+                            <img src="assets/e01f5d3cd9029bd465a4c7158689ab1619693014.png" alt="">
+                        </div>
+                        <h4>Sleeve Striped T-shirt</h4>
+                        <div class="card-info">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half"></i>
+                            </div>
+                            <div class="card-rate"><span class="rate"> 4.5/</span>5</div>
+                        </div>
+
+                        <b>
+                            <div class="card-numbers">$130 <span class="old">$160</span> <span
+                                    class="card-sale">-20%</span> </div>
+                        </b>
+
+                    </div>
+
+                    <div class="pr-card">
+                        <div class="pr-card-img">
+                            <img src="assets/e01f5d3cd9029bd465a4c7158689ab1619693014.png" alt="">
+                        </div>
+                        <h4>Sleeve Striped T-shirt</h4>
+                        <div class="card-info">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half"></i>
+                            </div>
+                            <div class="card-rate"><span class="rate"> 4.5/</span>5</div>
+                        </div>
+
+                        <b>
+                            <div class="card-numbers">$130 <span class="old">$160</span> <span
+                                    class="card-sale">-20%</span> </div>
+                        </b>
+
+                    </div>
+
+                    <div class="pr-card">
+                        <div class="pr-card-img">
+                            <img src="assets/e01f5d3cd9029bd465a4c7158689ab1619693014.png" alt="">
+                        </div>
+                        <h4>Sleeve Striped T-shirt</h4>
+                        <div class="card-info">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half"></i>
+                            </div>
+                            <div class="card-rate"><span class="rate"> 4.5/</span>5</div>
+                        </div>
+
+                        <b>
+                            <div class="card-numbers">$130 <span class="old">$160</span> <span
+                                    class="card-sale">-20%</span> </div>
+                        </b>
+
+                    </div> -->
+          </div>
+
+          <button class="pr-btn">View All</button>
+        </div>
+      </section>
+
+      <section class="style">
+        <div class="container">
+          <div class="style-wrapper">
+            <h2 class="style-title">BROWSE BY dress STYLE</h2>
+
+            <div class="style-content">
+              <div class="style-card style1 men">
+                <p class="style-info">Casual</p>
+                <img src="/assets/men.png" alt="" />
+              </div>
+              <div class="style-card style2 men2">
+                <p class="style-info">Formal</p>
+
+                <img src="/assets/men2.png" alt="" />
+              </div>
+              <div class="style-card style2 qiz">
+                <p class="style-info">Party</p>
+
+                <img src="/assets/qiz.png" alt="" />
+              </div>
+              <div class="style-card style1 gym">
+                <p class="style-info">Gym</p>
+
+                <img src="/assets/gym.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="customers">
+        <div class="container">
+          <div class="customers-wrapper">
+            <h2 class="cus-title">OUR HAPPY CUSTOMERS</h2>
+            <div class="cus-cards">
+              <div class="cus-card">
+                <div class="stars">
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                </div>
+
+                <div class="cus-info">
+                  <div class="cus-name">
+                    <p class="cus-nick">Sarah M.</p>
+                    <i class="fa-solid fa-circle-check chek"></i>
+                  </div>
+                  <p class="cus-com">
+                    "I'm blown away by the quality and style of the clothes I
+                    received from Shop.co. From casual wear to elegant dresses,
+                    every piece I've bought has exceeded my expectations.”
+                  </p>
+                </div>
+              </div>
+
+              <div class="cus-card">
+                <div class="stars">
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                </div>
+
+                <div class="cus-info">
+                  <div class="cus-name">
+                    <p class="cus-nick">Sarah M.</p>
+                    <i class="fa-solid fa-circle-check chek"></i>
+                  </div>
+                  <p class="cus-com">
+                    "I'm blown away by the quality and style of the clothes I
+                    received from Shop.co. From casual wear to elegant dresses,
+                    every piece I've bought has exceeded my expectations.”
+                  </p>
+                </div>
+              </div>
+
+              <div class="cus-card">
+                <div class="stars">
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                </div>
+
+                <div class="cus-info">
+                  <div class="cus-name">
+                    <p class="cus-nick">Sarah M.</p>
+                    <i class="fa-solid fa-circle-check chek"></i>
+                  </div>
+                  <p class="cus-com">
+                    "I'm blown away by the quality and style of the clothes I
+                    received from Shop.co. From casual wear to elegant dresses,
+                    every piece I've bought has exceeded my expectations.”
+                  </p>
+                </div>
+              </div>
+
+              <div class="cus-card">
+                <div class="stars">
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                </div>
+
+                <div class="cus-info">
+                  <div class="cus-name">
+                    <p class="cus-nick">Sarah M.</p>
+                    <i class="fa-solid fa-circle-check chek"></i>
+                  </div>
+                  <p class="cus-com">
+                    "I'm blown away by the quality and style of the clothes I
+                    received from Shop.co. From casual wear to elegant dresses,
+                    every piece I've bought has exceeded my expectations.”
+                  </p>
+                </div>
+              </div>
+              <div class="cus-card">
+                <div class="stars">
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                </div>
+
+                <div class="cus-info">
+                  <div class="cus-name">
+                    <p class="cus-nick">Sarah M.</p>
+                    <i class="fa-solid fa-circle-check chek"></i>
+                  </div>
+                  <p class="cus-com">
+                    "I'm blown away by the quality and style of the clothes I
+                    received from Shop.co. From casual wear to elegant dresses,
+                    every piece I've bought has exceeded my expectations.”
+                  </p>
+                </div>
+              </div>
+              <div class="cus-card">
+                <div class="stars">
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                  <i class="fa-solid fa-star cus-star"></i>
+                </div>
+
+                <div class="cus-info">
+                  <div class="cus-name">
+                    <p class="cus-nick">Sarah M.</p>
+                    <i class="fa-solid fa-circle-check chek"></i>
+                  </div>
+                  <p class="cus-com">
+                    "I'm blown away by the quality and style of the clothes I
+                    received from Shop.co. From casual wear to elegant dresses,
+                    every piece I've bought has exceeded my expectations.”
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="newslatter">
+        <div class="container">
+          <div class="new-con">
+            <div class="new-left">
+              <h1>
+                STAY UPTO DATE ABOUT <br />
+                OUR LATEST OFFERS
+              </h1>
+            </div>
+            <form class="new-right form">
+              <div class="inputs">
+                <div class="input-r">
+                  <input
+                    placeholder="Enter your name"
+                    type="text"
+                    class="name"
+                  />
+
+                  <input
+                    placeholder="Enter your phone number"
+                    type="number"
+                    class="number"
+                  />
+                </div>
+
+                <textarea
+                  class="textarea"
+                  name=""
+                  id=""
+                  placeholder="your comment"
+                ></textarea>
+              </div>
+              <button type="submit" class="subscribe">
+                Subscribe to Newsletter
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-top">
+        <div class="footer-left">
+          <h2>SHOP.CO</h2>
+          <p>
+            We have clothes that suits your style<br />
+            and which you’re proud to wear.<br />
+            From women to men.
+          </p>
+
+          <div class="socials">
+            <div class="i">
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+            <div class="i">
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div class="i">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="i">
+              <i class="fa-brands fa-github"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h4>COMPANY</h4>
+            <p>About</p>
+            <p>Features</p>
+            <p>Works</p>
+            <p>Career</p>
+          </div>
+
+          <div>
+            <h4>HELP</h4>
+            <p>Customer Support</p>
+            <p>Delivery Details</p>
+            <p>Terms & Conditions</p>
+            <p>Privacy Policy</p>
+          </div>
+
+          <div>
+            <h4>FAQ</h4>
+            <p>Account</p>
+            <p>Manage Deliveries</p>
+            <p>Orders</p>
+            <p>Payments</p>
+          </div>
+
+          <div>
+            <h4>RESOURCES</h4>
+            <p>Free eBooks</p>
+            <p>Development Tutorial</p>
+            <p>How to - Blog</p>
+            <p>Youtube Playlist</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom container">
+        <p>Shop.co © 2000-2023, All Rights Reserved</p>
+
+        <div class="payments">
+          <img src="https://img.icons8.com/color/48/visa.png" />
+          <img src="https://img.icons8.com/color/48/mastercard.png" />
+          <img src="https://img.icons8.com/color/48/paypal.png" />
+          <img src="https://img.icons8.com/color/48/apple-pay.png" />
+          <img src="https://img.icons8.com/color/48/google-pay.png" />
+        </div>
+      </div>
+    </footer>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css"
+    />
+    <script src="./js/index.js"></script>
+  </body>
+</html>

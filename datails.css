@@ -1,0 +1,45 @@
+.contant-tab{
+    display: none;
+}
+
+.btns{
+    display: flex;
+}
+
+
+.tab{
+    width: 100%;
+    text-align: center;
+    border: none;
+    background-color: #fff;
+}
+
+.tab.active{
+    border-bottom: 1px solid #000;
+}
+
+.active{
+    display: flex;
+}
+
+
+.add-comment__modal{
+  display: none;
+}
+
+.add-comment__modal.active{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ddd;
+}
+
+.comment-item{
+  list-style: none;
+  padding: 20px;
+  border: 1px solid #ddd;
+  margin-top: 20px;
+}

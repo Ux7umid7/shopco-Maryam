@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="stylesheet" href="/css/details.css" />
+
+    <!-- (fontawesome link) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- (end fontawesome link) -->
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <h1 class="header-logo">SHOP.CO</h1>
+        </div>
+
+        <div class="options">
+          <select class="header-option" name="" id="">
+            <option value="">Shop</option>
+            <option value="">b</option>
+            <option value="">c</option>
+          </select>
+
+          <a class="header-link" href="">On sale</a>
+          <a class="header-link" href="">New Arrivals</a>
+          <a class="header-link" href="">Brands</a>
+        </div>
+
+        <div class="search">
+          <input type="text" placeholder="Search for products..." />
+        </div>
+
+        <div class="accaunt">
+          <a href="/pages/cart.html">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count">0</span>
+          </a>
+
+          <i class="fa-regular fa-circle-user"></i>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="details">
+          <div class="container details-wr"></div>
+        </div>
+      </section>
+
+      <section class="details-info">
+        <div class="container">
+          <div class="details-info__wrapper">
+            <div class="btns">
+              <button data-id="detail" class="tab">Product Details</button>
+              <button data-id="rating" class="tab">Rating & Reviews</button>
+              <button data-id="faqs" class="tab">FAQs</button>
+            </div>
+
+            <div id="detail" class="content-tab">detail</div>
+            <div id="rating" class="content-tab">rating</div>
+            <div id="faqs" class="content-tab">faqs</div>
+          </div>
+        </div>
+      </section>
+
+
+
+      
+  <div class="rating">
+    <div class="icon-star">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+    </div>
+
+    <span class="rate-text"><span>
+  </div>
+
+  <div id="rating" class="content-tab active">
+    <div class="content-tab__wrapper">
+  
+      <div class="comment-header">
+        <h3>All Reviews</h3>
+  
+        <button class="add-comment">
+          Write a Review
+        </button>
+      </div>
+  
+      <form class="add-comment__modal">
+  
+        <span class="comment-close">
+          ✕
+        </span>
+  
+        <h3>Вероника Лимонова</h3>
+  
+        <input
+          class="user-comment"
+          type="text"
+          placeholder="add comment"
+        />
+  
+        <input
+          class="user-rate"
+          type="number"
+          maxlength="5"
+          placeholder="rating"
+        />
+  
+        <button type="submit">
+          Post Review
+        </button>
+  
+      </form>
+  
+      <ul class="comment-list">
+        <li class="comment-item"></li>
+      </ul>
+  
+    </div>
+  </div>
+
+
+      <section class="comments">
+        <div class="container">
+          <div class="comments__wrapper">
+            <ul class="comment-list">
+
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+
+
+    
+    <script src="/js/details.js"></script>
+  </body>
+</html>

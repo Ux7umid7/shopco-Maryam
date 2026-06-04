@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Details</title>
+  <link rel="stylesheet" href="./css/details.css">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+  />
+</head>
+<body>
+<!-- 
+  <header class="header">
+  <div class="header__wrapper">
+
+    <div class="logo">
+      <img src="./img/SHOP.CO.svg" alt="logo">
+    </div>
+
+    <nav class="nav">
+      <ul class="header__list">
+        <li>
+            <a href="" class="header__item">Shop</a>
+        </li>
+
+        <li>
+          <a href="." class="header__item">On Sale</a>
+        </li>
+
+        <li>
+          <a href="#blog" class="header__item">New Arrivals</a>
+        </li>
+
+        <li>
+          <a href="./ecom/shoplist.html" class="header__item">Brands</a>
+        </li>
+
+      </ul>
+    </nav>
+
+    <div class="input__wrapper">
+      <button class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <input type="search" class="input" placeholder="Search for products...">
+    </div>
+
+   
+    <div class="header__icons">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <i class="fa-regular fa-circle-user"></i>
+    </div>
+
+  </div>
+</header>
+
+<section class="details">
+  <div class="container">
+
+    <div class="details__wrapper">
+
+      <div class="details__left">
+
+        <div class="mini__imgs">
+          <img id="mini1" src="" alt="">
+          <img id="mini2" src="" alt="">
+          <img id="mini3" src="" alt="">
+          <img id="mini4" src="" alt="">
+        </div>
+
+        <div class="big__img">
+          <img id="mainImg" src="" alt="">
+        </div>
+
+      </div>
+
+      <div class="details__right">
+
+        <h1 id="title"></h1>
+
+        <div class="stars">
+          
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+          <span id="rating"></span>
+        </div>
+
+        <div class="details__price">
+
+          <h2 id="price"></h2>
+
+          <del id="oldPrice"></del>
+
+          <small id="discount"></small>
+
+        </div>
+
+        <p>
+          This graphic t-shirt which is perfect for any occasion.
+          Crafted from a soft and breathable fabric.
+        </p>
+
+        <div class="sizes">
+
+          <button>Small</button>
+          <button>Medium</button>
+          <button class="active">Large</button>
+          <button>X-Large</button>
+
+        </div>
+
+        <button class="cart">
+          Add to Cart
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="details-info">
+  <div class="container">
+    <div class="details-info__wrapper">
+      <div class="btns">
+        <button data-id="details" class="tab">Product Details</button>
+        <button data-id="rating" class="tab">Rating & Reviews</button>
+        <button data-id="faqs" class="tab">FAQs</button>
+      </div>
+      <div id="detail" class="content-tab">details</div>
+      <div id="rating" class="content-tab">rating</div>
+      <div id="faqs" class="content-tab">faqs</div>
+    </div>
+  </div>
+</section>
+
+<section class="comments">
+  <div class="container">
+    <div class="comment__wrapper">
+      <ul class="comment-lit">
+        
+      </ul>
+    </div>
+  </div>
+</section> -->
+<div class="card">
+  <div class="card-img">
+    <img src="" alt="" />
+  </div>
+
+  <h3 class="card-title"></h3>
+
+  <div class="rating">
+    <div class="icon-star">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+    </div>
+
+    <span class="rate-text"><span>
+  </div>
+
+  <div id="rating" class="content-tab active">
+    <div class="content-tab__wrapper">
+  
+      <div class="comment-header">
+        <h3>All Reviews</h3>
+  
+        <button class="add-comment">
+          Write a Review
+        </button>
+      </div>
+  
+      <form class="add-comment__modal">
+  
+        <span class="comment-close">
+          ✕
+        </span>
+  
+        <h3>Вероника Лимонова</h3>
+  
+        <input
+          class="user-comment"
+          type="text"
+          placeholder="add comment"
+        />
+  
+        <input
+          class="user-rate"
+          type="number"
+          maxlength="5"
+          placeholder="rating"
+        />
+  
+        <button type="submit">
+          Post Review
+        </button>
+  
+      </form>
+  
+      <ul class="comment-list">
+        <li class="comment-item"></li>
+      </ul>
+  
+    </div>
+  </div>
+
+<script src="./datails.js"></script>
+</body>
+</html>

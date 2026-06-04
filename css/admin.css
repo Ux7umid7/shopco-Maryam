@@ -1,0 +1,243 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+  
+  body{
+    background:#f3f3f3;
+  }
+  
+  .wrapper{
+    display:flex;
+    min-height:100vh;
+  }
+  
+  .sidebar{
+    width:220px;
+    background:white;
+    padding:20px;
+    border-right:1px solid #ddd;
+  }
+  
+  .logo{
+    margin-bottom:30px;
+    font-size:28px;
+  }
+  
+  .sidebar button{
+    width:100%;
+    background:black;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:12px;
+    cursor:pointer;
+  }
+  
+  .sidebar input{
+    width:100%;
+    margin-top:30px;
+  }
+  
+  
+  .main{
+    flex:1;
+    padding:30px;
+  }
+  
+  /* .top{
+     display:flex;
+    justify-content:flex-end;
+    margin-bottom:30px;
+  } */
+  
+  .add-btn{
+    background:black;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-left: 87%;
+    margin-bottom: 12px;
+  }
+  
+  table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+  }
+  
+  th,td{
+    padding:15px;
+    text-align:center;
+    border:1px solid #eee;
+  }
+  
+  td img{
+    width:50px;
+  }
+  
+  .edit{
+    background:#7d8cff;
+    border:none;
+    padding:8px;
+    border-radius:8px;
+    cursor:pointer;
+  }
+  
+  .delete{
+    background:#ff4747;
+    border:none;
+    padding:8px;
+    border-radius:8px;
+    cursor:pointer;
+  }
+  
+  .add-product__modal {
+    justify-self: center;
+    align-content: center;
+    height: 100vh;
+    border: none;
+    background-color: transparent;
+  }
+  
+  .form {
+    width: 350px;
+    background-color: #666464;
+    padding: 20px;
+    border-radius: 20px;
+  
+  }
+  
+  #modal::backdrop {
+    background-color: #53535302;
+    backdrop-filter: blur(2px);
+  }
+  
+  .form input {
+    width: 100%;
+    padding: 12px 4px;
+    font-size: 20px;
+  }
+  
+  /* delete modal */
+  .del-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.15);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+  }
+  
+  .del-modal.active {
+      display: flex;
+  }
+  
+  .del-box {
+      width: 360px;
+      background: rgb(253, 253, 253);
+      border-radius: 16px;
+      padding: 30px;
+      text-align: center;
+  }
+  
+  .del-box h3 {
+      font-size: 20px;
+      margin-bottom: 20px;
+  }
+  
+  .del-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+  }
+  
+  .confirm-cencel {
+      padding: 10px 22px;
+      border-radius: 8px;
+      border: 1px solid black;
+      background: white;
+      cursor: pointer;
+  }
+  
+  .confirm-del {
+      padding: 10px 26px;
+      border-radius: 8px;
+      border: none;
+      background: black;
+      color: white;
+      cursor: pointer;
+  }
+  
+  
+  .show {
+    display: flex;
+  }
+
+
+  .edit-modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  
+    background-color: #00000040;
+    backdrop-filter: blur(12px);
+  
+    height: 100vh;
+    width: 100%;
+  }
+  
+  .edit-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+  }
+  
+  .edit-form input {
+    border: 1px solid #000;
+    padding: 10px 15px;
+    border-radius: 60px;
+  }
+  
+  .edit_btn-modal {
+    width: 100%;
+    height: 35px;
+    border: none;
+  
+    background-color: #000;
+    border-radius: 10px;
+    color: #fff;
+  
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+  
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+  }
+  
+  .edit-txt {
+    font-size: 24px;
+    font-weight: 800;
+    font-style: inherit;
+  }

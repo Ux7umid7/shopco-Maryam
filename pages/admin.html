@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/admin.css" />
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="sidebar">
+            <h1 class="logo">SHOP.CO</h1>
+
+            <button>Dashboard</button>
+            <button>Products</button>
+            <button>Types</button>
+        </div>
+
+        <div class="main">
+            <div class="top">
+
+                <button class="add-btn" popovertarget="modal">
+                    + Add Product
+                </button>
+
+                <div popover id="modal" class="add-product__modal">
+                    <h3>Adding new product</h3>
+
+                    <form class="form">
+                        <input class="title" type="text" placeholder="title" />
+                        <input class="price" type="text" placeholder="price" />
+                        <input class="size" type="text" placeholder="size" />
+                        <input class="colors" type="text" placeholder="colors" />
+                        <input class="type" type="text" placeholder="type" />
+                        <input class="category" type="text" placeholder="category" />
+                        <input class="description" type="text" placeholder="description" />
+                        <input class="file" type="file" />
+                        <button>Submit</button>
+                    </form>
+                </div>
+
+         <table class="table">
+    <thead>
+        <tr>
+            <th>T/R</th>
+            <th>IMAGES</th>
+            <th>NAME</th>
+            <th>PRICE</th>
+            <th>DISCOUNT</th>
+            <th>RATE</th>
+            <th>ACTION</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+
+    </tbody>
+</table>
+
+
+<div class="del-modal">
+
+    <div class="del-modal-box">
+
+        <h3>
+            Do you want to delete this product?
+        </h3>
+
+        <div class="del-btns">
+            <button class="confirm-cencel">
+                Cancel
+            </button>
+
+            <button class="confirm-del">
+                Yes
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="edit-modal">
+    <form class="edit-form">
+        <h3 class="edit-text">Edit product</h3>
+        <input type="text" class="edit-title" placeholder="title">
+        <input type="text" class="edit-price" placeholder="price">
+        <input type="text" class="edit-colors" placeholder="colors">
+        <button class="edit__btn-modal" type="submit">edit</button>
+    </form>
+</div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+
+</html>
